@@ -24,7 +24,7 @@ export default function Navbar() {
             <img
               src="/images/LogoHotel.png"
               alt="Logo Hotel Karimagua"
-              className="h-12 w-auto object-contain bg-white rounded-lg p-1 shadow-sm"
+              className="h-14 sm:h-16 w-auto object-contain bg-white rounded-xl p-1.5 shadow-md"
             />
             <div className="flex flex-col">
               <span className="font-heading font-bold text-lg md:text-xl tracking-wider text-secondary leading-tight">

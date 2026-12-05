@@ -21,7 +21,7 @@ export default function LocationFooter() {
               <img
                 src="/images/LogoHotel.png"
                 alt="Logo Hotel Karimagua"
-                className="h-12 w-auto bg-white rounded-lg p-1 shadow"
+                className="h-16 sm:h-20 w-auto object-contain bg-white rounded-xl p-1.5 shadow-md"
               />
               <div>
                 <h3 className="font-heading text-2xl font-bold text-secondary">
