@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import RoomsCatalog from './components/RoomsCatalog';
 import ServicesGrid from './components/ServicesGrid';
 import AboutSection from './components/AboutSection';
+import GallerySection from './components/GallerySection';
 import LocationFooter from './components/LocationFooter';
 import WhatsAppFloating from './components/WhatsAppFloating';
 
@@ -19,6 +20,7 @@ export default function App() {
         <RoomsCatalog />
         <ServicesGrid />
         <AboutSection />
+        <GallerySection />
       </main>
 
       {/* Pie de Página con Mapa Embebido */}
